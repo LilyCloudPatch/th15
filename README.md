@@ -13,7 +13,6 @@
 - [硬编码与启动框文本](files/100b/hardcoded.json)
 - [音乐室曲名与评论](files/100b/data/musiccmt.txt.json)
 
-对象位于 `files/100b/`，根 `manifest.json` / `manifest.sig` 锁定内容对象、目标和原资源 guard，并记录对象大小、SHA-256 等信息。
 基础内容由 LilyPatch 在原资源加载成功后虚拟覆盖，不改写游戏 EXE/DAT。
 
 本仓不包含游戏原档案、第三方补丁可执行代码、私钥或用户存档。
