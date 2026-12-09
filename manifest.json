@@ -2,9 +2,9 @@
   "schema_version": 4,
   "channel": "release",
   "game_id": "th15",
-  "issued_at": "2026-10-19T13:06:44Z",
-  "content_version": "2026.1019.5",
-  "minimum_launcher_version": "0.1.2",
+  "issued_at": "2026-12-09T01:32:49Z",
+  "content_version": "2026.1209.1",
+  "minimum_launcher_version": "0.1.4",
   "database_schema_version": 2,
   "targets": [
     {
@@ -102,6 +102,11 @@
       "sha256": "3ce8ed07962449ad0aa6bba629c2a8f6ee7a8bf7628aa90c6d7a81de5faaff3a",
       "byte_length": 14158,
       "path": "files/100b/data/face/enemy5/ename01.png"
+    },
+    {
+      "sha256": "3d742385d9c3887b24a5bea8bd5ea23ad7b31f39869b560da49570b1e9da878e",
+      "byte_length": 15837,
+      "path": "files/100b/data/musiccmt.txt.json"
     },
     {
       "sha256": "3e2486fe856f214b49787f575aa1b4a82626da69a79753bbfc513a0f67387ccb",
@@ -334,11 +339,6 @@
       "path": "files/100b/data/title/result00.png"
     },
     {
-      "sha256": "af18200bb82f933f1b4b5de96532b62671318fe22bbc9d9f879e4bfac360c831",
-      "byte_length": 15837,
-      "path": "files/100b/data/musiccmt.txt.json"
-    },
-    {
       "sha256": "b0967882cabfc88d31655afb7779324baba69f2bd19d137478c77f040c5de4cf",
       "byte_length": 754874,
       "path": "files/100b/data/ending/e07b.png"
@@ -469,6 +469,11 @@
       "path": "files/100b/data/title/selecttitle/sl_playerdata.png"
     },
     {
+      "sha256": "d2311730a4d9486ea12caddc26a9924086994ef18bd8df3cbf4f76f1a439b6d1",
+      "byte_length": 11199,
+      "path": "files/100b/data/e06.msg.json"
+    },
+    {
       "sha256": "d651d4468ea85788a0f933cfde0c7738ea60ab5c946e3bb522bb7e0df0691126",
       "byte_length": 642845,
       "path": "files/100b/data/ending/e04b.png"
@@ -522,11 +527,6 @@
       "sha256": "ea0a3156508a3cf07c44e5fb3d9bc176df0977f6056b522be479b28d9af484b6",
       "byte_length": 197094,
       "path": "files/100b/data/title/title_item00.png"
-    },
-    {
-      "sha256": "eee3843118b4c2acbcd59b6319a1cbf3d64087e70d18cf1f1a3dd49ef57c20f4",
-      "byte_length": 11199,
-      "path": "files/100b/data/e06.msg.json"
     },
     {
       "sha256": "f4ce3c0f65cd9c84e2b5ab82de5403b22ac753717b6affe6aee623704b688113",
@@ -668,7 +668,7 @@
     {
       "target_id": "th15_100b",
       "resource_path": "data/e06.msg.json",
-      "blob_sha256": "eee3843118b4c2acbcd59b6319a1cbf3d64087e70d18cf1f1a3dd49ef57c20f4",
+      "blob_sha256": "d2311730a4d9486ea12caddc26a9924086994ef18bd8df3cbf4f76f1a439b6d1",
       "source_encoding": "UTF-8",
       "resource_guard": {
         "original_sha256": "e285ec9a3e43066c6e3b179dc3ea0c688d66c790aa0b2fac95eb09b80620cbd5",
@@ -1283,7 +1283,7 @@
     {
       "target_id": "th15_100b",
       "resource_path": "data/musiccmt.txt.json",
-      "blob_sha256": "af18200bb82f933f1b4b5de96532b62671318fe22bbc9d9f879e4bfac360c831",
+      "blob_sha256": "3d742385d9c3887b24a5bea8bd5ea23ad7b31f39869b560da49570b1e9da878e",
       "source_encoding": "UTF-8",
       "resource_guard": {
         "original_sha256": "f318f4d487a6daab513972fefcd262164a0e6e0d816ab33b5ca700ab54cf7548",
